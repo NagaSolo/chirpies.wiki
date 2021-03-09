@@ -7,4 +7,5 @@
 * Realtime chat with another chirpers (seller)
 * Run indexed search
 
-![Proposed Architecture](https://github.com/NagaSolo/chirpies/blob/main/wiki/chirps_ecommerce.svg)# Proposed Architecture
+### Proposed Architecture
+![Proposed Architecture](https://github.com/NagaSolo/chirpies/blob/main/wiki/chirps_ecommerce.svg)
