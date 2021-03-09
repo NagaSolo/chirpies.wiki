@@ -5,7 +5,9 @@
 * MailChimp
 * SendInBlue
 * Amazon SES
-* SendGrid
+
+SendGrid
+***
 > Pros:
 > * Well Documented API
 > * Email could be sent from mobile or web
