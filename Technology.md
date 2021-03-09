@@ -13,6 +13,13 @@
 > Cons:
 > * Prices (free-tier is enough for a developer, but not for enterprise)
 
+> Price:
+> | Number of emails per month  | Cost | Price per 1000 emails |
+> | --------------------------- | ------------- | ------------- |
+> | 20,000  | $20  | $1 |
+> | 100,000  | $31.2  | $0.31 |
+> | 500,000  | Custom  | - | 
+
 **SendGrid (2nd Choice)**
 ***
 > Pros:
