@@ -2,15 +2,7 @@
 
 ### Transactional Email Software
 
-Mandrill (MailChimp)
-*** 
-> Pros:
-> * Added benefits if already using MailChimp suite of tools
-
-> Cons:
-> * Add-on to MailChimp (added cost)
-
-SendInBlue
+**SendInBlue (1st Choice)**
 *** 
 > Pros:
 > * Does marketing, transactional, and sending SMS (all configurable from a dashboard)
@@ -21,17 +13,7 @@ SendInBlue
 > Cons:
 > * Prices (free-tier is enough for a developer, but not for enterprise)
 
-Amazon SES
-***
-> Pros:
-> * Easy integration with other AWS solutions
-> * Send email via API or SMTP server
-> * Cost-efficient (only if application is hosted on Free-Tier on EC2)
-
-> Cons:
-> * Unfriendly UX dashboard
-
-SendGrid
+**SendGrid (2nd Choice)**
 ***
 > Pros:
 > * Developer friendly
@@ -41,4 +23,22 @@ SendGrid
 > * Robust analytics
 
 > Cons:
-> Not supporting desktop
+> No support for desktop
+
+Mandrill (MailChimp)
+*** 
+> Pros:
+> * Added benefits if already using MailChimp suite of tools
+
+> Cons:
+> * Add-on to MailChimp (added cost)
+
+Amazon SES
+***
+> Pros:
+> * Easy integration with other AWS solutions
+> * Send email via API or SMTP server
+> * Cost-efficient (only if application is hosted on Free-Tier on EC2)
+
+> Cons:
+> * Unfriendly UX dashboard
