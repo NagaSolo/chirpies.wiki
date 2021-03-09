@@ -1,6 +1,68 @@
 ## Microservices Stack
 
-### Transactional Email Software
+### Transactional Email Software (Open Source)
+
+**Postal (1st Choice)**
+*** 
+> Pros:
+> * Complete mail servers
+> * Provide API
+> * Filter spams
+> * Modifiable source code
+> * Automated installation (easy to install)
+> * Support IP pool for higher volume email sending
+
+> Cons:
+> * Learning curve
+
+> Requirements:
+> * Ruby
+> * MySQL
+> * Node.js
+> * Git
+
+> Price:
+> Open Source
+
+**Cuttlefish (2nd Choice)**
+*** 
+> Pros:
+> * Clean UI/UX
+> * Monitor bounce back, successfully reached destination, clicked email, opened email
+
+> Cons:
+> * No API support
+
+> Requirements:
+> * Ruby 2.5.1
+> * PostgresQL
+> * Redis (2.4 or greater)
+> * Postfix (optional for local development)
+
+> Price:
+> Open Source
+
+**Mail-In-A-Box**
+*** 
+> Pros:
+> * Easy setup/configuration
+> * HTTP/TLS support
+> * REST API
+
+> Cons:
+> * Legacy version of OS (Ubuntu14)
+
+> Requirements:
+> * Ubuntu 14.04 64bit VPS (Fresh installation)
+> * 768MB RAM or more (recommended, 1GB)
+> * 30GB or more HDD free space
+> * Allow the following ports: 22 (SSH), 25 (SMTP), 53 (DNS; must be open for both TCP, UDP), 80 (HTTP), 443 (HTTPS), 587 (SMTP submission), and 993 (IMAP), if server is behind firewall/router
+
+> Price:
+> Open Source
+
+
+### Transactional Email Provider
 
 **SendInBlue (1st Choice)**
 *** 
