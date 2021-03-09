@@ -1,12 +1,12 @@
 ## Microservices Stack
 
 ### Transactional Email Software
-* SMTP
 
 Mandrill (MailChimp)
 *** 
 > Pros:
 > * Added benefits if already using MailChimp suite of tools
+
 > Cons:
 > * Add-on to MailChimp (added cost)
 
@@ -17,6 +17,7 @@ SendInBlue
 > * Drag and drop builder
 > * A/B test campaign
 > * Various integration tools with CRM and Ecommerce platform
+
 > Cons:
 > * Prices (free-tier is enough for a developer, but not for enterprise)
 
@@ -38,5 +39,6 @@ SendGrid
 > * Email could be sent from mobile or web
 > * 24/7 support even for free plan
 > * Robust analytics
+
 > Cons:
 > Not supporting desktop
