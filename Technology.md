@@ -15,10 +15,11 @@
 
 > Price:
 > | Number of emails per month  | Cost | Price per 1000 emails |
-> | --------------------------- | ------------- | ------------- |
-> | 20,000  | $20  | $1 |
-> | 100,000  | $31.2  | $0.31 |
-> | 500,000  | Custom  | - | 
+> | --------------------------- | ---- | --------------------- |
+> | 20,000 | $20 | $1 |
+> | 100,000 | $31.2 | $0.31 |
+> | 500,000 | Custom | - |
+> Free Tier - 300 emails per day or ~9,000 per month
 
 **SendGrid (2nd Choice)**
 ***
@@ -32,6 +33,14 @@
 > Cons:
 > No support for desktop
 
+> Price:
+> | Number of emails per month  | Cost | Price per 1000 emails |
+> | --------------------------- | ---- | --------------------- |
+> | 20,000 | $14.95 | $0.75 |
+> | 100,000 | $29.95.2 | $0.3 |
+> | 500,000 | $199.5 | $0.4 |
+> Free Tier - 40,000 free emails for 30 days then, 100 per day or ~3000 per month
+
 Mandrill (MailChimp)
 *** 
 > Pros:
@@ -39,6 +48,15 @@ Mandrill (MailChimp)
 
 > Cons:
 > * Add-on to MailChimp (added cost)
+
+> Price:
+> | Number of emails per month  | Cost | Price per 1000 emails |
+> | --------------------------- | ---- | --------------------- |
+> | 20,000 | $2 + S | $0.1 |
+> | 100,000 | $10 + S | $0.1 |
+> | 500,000 | $50 + S | $0.1 |
+> Free Tier - NONE
+> S - Subscription fee to MailChimp
 
 Amazon SES
 ***
@@ -49,3 +67,11 @@ Amazon SES
 
 > Cons:
 > * Unfriendly UX dashboard
+
+> Price:
+> | Number of emails per month  | Cost | Price per 1000 emails |
+> | --------------------------- | ---- | --------------------- |
+> | 20,000 | $2 | $0.1 |
+> | 100,000 | $10 | $0.1 |
+> | 500,000 | $50 | $0.1 |
+> Free Tier - 62,000 free emails for 30 days if application hosted on EC2, else NONE
