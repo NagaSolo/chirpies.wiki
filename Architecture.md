@@ -8,4 +8,4 @@
 * Realtime chat with another chirpers (seller)
 * Run indexed search
 
-![Proposed Architecture](wiki/chirps_ecommerce.svg)
+![Proposed Architecture](/wiki/chirps_ecommerce.svg)
