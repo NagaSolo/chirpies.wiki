@@ -9,3 +9,5 @@
 
 ### Proposed Architecture
 ![Proposed Architecture](https://github.com/NagaSolo/chirpies/blob/main/wiki/chirps_ecommerce.svg)
+
+### Proposed Architecture AWS
